@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img">
+<title>ROC на тестовой выборке, AUC = 0.6250</title>
+<rect width="640" height="480" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#182638">
+<text x="320" y="34" text-anchor="middle" font-size="20">ROC на тестовой выборке · AUC = 0.6250</text>
+<path d="M 80.0 62 V 387 M 80 387.0 H 590" stroke="#dce4ed"/>
+<text x="80.0" y="409" text-anchor="middle">0.0</text>
+<text x="68" y="392.0" text-anchor="end">0.0</text>
+<path d="M 182.0 62 V 387 M 80 322.0 H 590" stroke="#dce4ed"/>
+<text x="182.0" y="409" text-anchor="middle">0.2</text>
+<text x="68" y="327.0" text-anchor="end">0.2</text>
+<path d="M 284.0 62 V 387 M 80 257.0 H 590" stroke="#dce4ed"/>
+<text x="284.0" y="409" text-anchor="middle">0.4</text>
+<text x="68" y="262.0" text-anchor="end">0.4</text>
+<path d="M 386.0 62 V 387 M 80 192.0 H 590" stroke="#dce4ed"/>
+<text x="386.0" y="409" text-anchor="middle">0.6</text>
+<text x="68" y="197.0" text-anchor="end">0.6</text>
+<path d="M 488.0 62 V 387 M 80 126.99999999999999 H 590" stroke="#dce4ed"/>
+<text x="488.0" y="409" text-anchor="middle">0.8</text>
+<text x="68" y="132.0" text-anchor="end">0.8</text>
+<path d="M 590.0 62 V 387 M 80 62.0 H 590" stroke="#dce4ed"/>
+<text x="590.0" y="409" text-anchor="middle">1.0</text>
+<text x="68" y="67.0" text-anchor="end">1.0</text>
+<path d="M 80 62 V 387 H 590" fill="none" stroke="#182638"/>
+<text x="335" y="438" text-anchor="middle">False Positive Rate</text>
+<text x="23" y="225" text-anchor="middle" transform="rotate(-90 23 225)">True Positive Rate</text>
+<polyline points="80.00,387.00 590.00,62.00" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="80.00,387.00 80.00,305.75 119.23,285.44 158.46,265.12 158.46,244.81 236.92,224.50 472.31,122.94 511.54,122.94 590.00,62.00" fill="none" stroke="#1765bd" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="80.00" cy="387.00" r="3.5" fill="#1765bd"/>
+<circle cx="80.00" cy="305.75" r="3.5" fill="#1765bd"/>
+<circle cx="119.23" cy="285.44" r="3.5" fill="#1765bd"/>
+<circle cx="158.46" cy="265.12" r="3.5" fill="#1765bd"/>
+<circle cx="158.46" cy="244.81" r="3.5" fill="#1765bd"/>
+<circle cx="236.92" cy="224.50" r="3.5" fill="#1765bd"/>
+<circle cx="472.31" cy="122.94" r="3.5" fill="#1765bd"/>
+<circle cx="511.54" cy="122.94" r="3.5" fill="#1765bd"/>
+<circle cx="590.00" cy="62.00" r="3.5" fill="#1765bd"/>
+<path d="M 143 460 H 176" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="186" y="465" font-size="13">Случайное ранжирование</text>
+</g></svg>

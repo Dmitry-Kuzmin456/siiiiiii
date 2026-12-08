@@ -1,0 +1,47 @@
+Запросы для вкладки DL Query в Protégé.
+Файл онтологии: lab1/ontology/games.rdf
+
+Reasoner → HermiT → Start reasoner.
+Справа отметьте Instances и снимите Subclasses.
+Вставьте текст в Query и нажмите Execute.
+
+
+Hero
+Кого ждём: steve, alex.
+Prolog: hero(X).
+
+Tool
+Кого ждём: wooden_pickaxe, stone_pickaxe, iron_pickaxe, diamond_pickaxe.
+Prolog: tool(X).
+
+PassiveMob
+Кого ждём: cow, pig, sheep.
+Prolog: mob(X), \+ hostile(X). Вместо отрицания берётся класс мирных мобов.
+
+Hero and wields value diamond_pickaxe
+Кого ждём: steve.
+Prolog: hero(X), wields(X, diamond_pickaxe).
+
+Hero and canMine value obsidian
+Кого ждём: steve.
+Prolog: can_mine(steve, Tool, obsidian, Have, Need).
+
+Hero and canKill value zombie
+Кого ждём: steve, alex.
+Prolog: can_kill(Hero, Tool, zombie, Drop, win).
+
+ArmedHero
+Кого ждём: steve, alex.
+Prolog: armed(Hero).
+
+Hero and strongerHero value alex
+Кого ждём: steve.
+Prolog: stronger_hero(H1, alex).
+
+Hero and canKill value zombie and canMine value obsidian
+Кого ждём: steve.
+Prolog: can_kill(Hero, Tool, zombie, Drop, win), can_mine(Hero, _, obsidian, _, _).
+
+inverse (canMine) some Hero and drops some Item
+Кого ждём: coal_ore.
+Prolog: can_mine(Hero, Tool, Block, Have, Need), drops(Block, Item).

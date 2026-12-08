@@ -1,0 +1,38 @@
+Queries for swipl -s games.pl                                                                       % Запросы для swipl -s games.pl
+Each query ends with a dot. ; more answers, Enter stop.                                             % Каждый запрос заканчивается точкой. ; следующий ответ, Enter остановить.
+Use lowercase: steve, not Steve.                                                                    % Строчные буквы: steve, не Steve.
+
+1. Facts:                                                                                           % 1. Факты:
+hero(steve).                                                                                        % герой(стив).
+hostile(zombie).                                                                                    % враждебный(зомби).
+tool(X).                                                                                            % инструмент(Икс).
+hero(X).                                                                                            % герой(Икс).
+
+2. And / or / not:                                                                                  % 2. И / или / не:
+hero(X), wields(X, diamond_pickaxe).                                                                % герой(Икс), держит(Икс, алмазная_кирка).
+block(X); tool(X).                                                                                  % блок(Икс); инструмент(Икс).
+mob(X), \+ hostile(X).                                                                              % моб(Икс), не враждебный(Икс).
+
+3. Variables:                                                                                       % 3. Переменные:
+wields(Hero, Tool).                                                                                 % держит(Герой, Инструмент).
+tool_level(Tool, Level).                                                                            % уровень_инструмента(Инструмент, Уровень).
+requires_level(obsidian, L).                                                                        % требует_уровень(обсидиан, Эль).
+
+4. Rules (can_mine/5 and can_kill/5):                                                               % 4. Правила (can_mine/5 и can_kill/5):
+can_mine(steve, Tool, obsidian, Have, Need).                                                        % может_добыть(стив, Инструмент, обсидиан, Имеется, Нужно).
+can_mine(alex, Tool, obsidian, Have, Need).                                                         % может_добыть(алекс, Инструмент, обсидиан, Имеется, Нужно).
+can_kill(steve, Tool, zombie, Drop, Result).                                                        % может_убить(стив, Инструмент, зомби, Дроп, Результат).
+can_kill(alex, Tool, cow, Drop, Result).                                                            % может_убить(алекс, Инструмент, корова, Дроп, Результат).
+can_kill(Hero, Tool, Mob, Drop, Result).                                                            % может_убить(Герой, Инструмент, Моб, Дроп, Результат).
+armed(Hero).                                                                                        % вооружён(Герой).
+stronger_hero(H1, H2).                                                                              % сильнее_герой(Г1, Г2).
+
+5. Harder:                                                                                          % 5. Сложнее:
+can_mine(steve, Ts, Block, Hs, Ns), \+ can_mine(alex, _, Block, _, _).                              % может_добыть(стив, Кирки_С, Блок, Имеется_С, Нужно_С), не может_добыть(алекс, _, Блок, _, _).
+can_kill(Hero, Tool, zombie, Drop, win), can_mine(Hero, _, obsidian, _, _).                         % может_убить(Герой, Инструмент, зомби, Дроп, победа), может_добыть(Герой, _, обсидиан, _, _).
+hero(H), \+ can_mine(H, _, obsidian, _, _).                                                         % герой(Г), не может_добыть(Г, _, обсидиан, _, _).
+can_mine(Hero, Tool, Block, Have, Need), Have =:= Need.                                             % может_добыть(Герой, Инструмент, Блок, Имеется, Нужно), Имеется =:= Нужно.
+can_kill(Hero, Tool, Mob, none, win).                                                               % может_убить(Герой, Инструмент, Моб, нет, победа).
+can_mine(Hero, Tool, Block, Have, Need), drops(Block, Item).                                        % может_добыть(Герой, Инструмент, Блок, Имеется, Нужно), дропает(Блок, Предмет).
+
+halt.                                                                                               % выход.
